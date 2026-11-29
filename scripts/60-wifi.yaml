@@ -1,0 +1,11 @@
+# /etc/netplan/60-wifi.yaml  -  Wi-Fi for the VisionFive V1 (2.4 GHz only)
+# Replace the network name and password, then:
+#   sudo chmod 600 /etc/netplan/60-wifi.yaml && sudo netplan apply
+network:
+  version: 2
+  wifis:
+    wlan0:
+      dhcp4: true
+      access-points:
+        "YOUR_NETWORK_NAME":
+          password: "YOUR_WIFI_PASSWORD"
